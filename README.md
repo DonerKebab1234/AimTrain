@@ -1,0 +1,1 @@
+AimTrain, a small aim trainer. Download AimTrain.exe under Releases. The models, pictures and sounds in it belong to their makers (Settings > Credits) and may not be taken out, passed on or used by themselves.
